@@ -2,6 +2,6 @@
 -------------------------------------------------------------------------------------------------------------------------------
 Feito em (PHP e HTML)
 
-# Atenção!
+# Principal caracteristica
 
-A pagina está em desenvolvimento "não esta completa".
+quando for feito o login o fundo do site muda com a cor escolhida
